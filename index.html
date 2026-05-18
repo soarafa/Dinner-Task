@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's for Dinner</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/all.css" />
+  </head>
+  <body>
+    <!-- First Section Navbar -->
+    <nav
+      class="navbar navbar-expand-lg bg-body-tertiary bg-white shadow-sm py-3"
+    >
+      <div class="container">
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <div class="d-flex justify-content-between align-items-center w-100">
+            <div
+              class="logo d-flex flex-wrap justify-content-center align-items-sm-start"
+            >
+              <div class="icon me-2">
+                <i
+                  class="fa-solid fa-utensils fa-lg bg-color-orange logo-color rounded-5"
+                ></i>
+              </div>
+              <div>
+                <h1 class="fs-5 fw-bold my-0">What's For Dinner</h1>
+                <p class="fs-12 second-color">Your daily meal inspiration</p>
+              </div>
+            </div>
+            <div
+              class="d-flex flex-wrap justify-content-center align-items-center"
+            >
+              <button class="btn btn-none">
+                <i class="fa-solid fa-bookmark fa-lg bookmark-style"></i>
+              </button>
+              <button class="btn btn-none">
+                <i
+                  class="fa-solid fa-clock-rotate-left fa-lg bookmark-style"
+                ></i>
+              </button>
+              <button class="btn btn-none">
+                <i class="fa-solid fa-gear fa-lg bookmark-style"></i>
+              </button>
+              <div class="img-style">
+                <img
+                  class="d-block w-100 rounded-5 border-orange"
+                  src="./imgs/avatar-1.jpg"
+                  alt="restaurant-owner-photo"
+                />
+              </div>
+            </div>
+          </div>
+          <!-- info -->
+
+          <div class="d-flex">
+            <!-- icons -->
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <section class="section1 mt-5 w-90 scroll-list-main m-auto">
+        <div class="card">
+          <div class="row g-0">
+            <div class="col-md-5 section-img">
+              <img
+                id="foodImage"
+                class="w-100 object-fit-contain rounded-start-2"
+                src="./imgs/food1.jpg"
+                class="img-fluid rounded-start"
+                alt="Beef Tacos Image"
+              />
+              <div
+                class="review d-flex justify-content-between align-items-center m-auto"
+              >
+                <i
+                  class="fa-solid fa-star mx-2"
+                  style="color: rgb(253, 199, 0)"
+                ></i>
+                <p class="fa-2 fw-bold m-0" id="foodRating">
+                  4.7 <span class="fw-normal">(389 reviews)</span>
+                </p>
+              </div>
+              <div
+                class="time-section w-75 d-flex align-items-center justify-content-between px-5 py-3 mx-auto"
+              >
+                <div class="cook-time">
+                  <i
+                    class="fa-solid fa-clock fa-xl"
+                    style="color: rgb(100%, 41%, 0%)"
+                  ></i>
+                  <p class="second-color mb-0">Prep Time</p>
+                  <p class="fw-bold" id="prepTime">15 min</p>
+                </div>
+                <div class="cook-time">
+                  <i
+                    class="fa-solid fa-fire-burner fa-xl"
+                    style="color: rgb(251, 44, 54)"
+                  ></i>
+                  <p class="second-color mb-0">Cook Time</p>
+                  <p class="fw-bold" id="cookTime">240 min</p>
+                </div>
+                <div class="cook-time">
+                  <i
+                    class="fa-solid fa-people-group fa-xl"
+                    style="color: rgb(84, 151, 255)"
+                  ></i>
+                  <p class="second-color mb-0">Servings</p>
+                  <p class="fw-bold" id="servings">4 people</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-7">
+              <div class="container">
+                <div class="card-body m-auto mt-4">
+                  <div class="d-flex justify-content-start">
+                    <p
+                      id="difficultyBadge"
+                      class="fs-12 color-green bg-color-green fit-content px-2 py-1 rounded-5 mx-2"
+                    >
+                      Easy
+                    </p>
+                    <p
+                      id="cuisineBadge"
+                      class="fs-12 color-blue bg-color-blue fit-content px-2 py-1 rounded-5"
+                    >
+                      American
+                    </p>
+                  </div>
+                  <div
+                    class="d-flex flex-wrap justify-content-between align-items-center"
+                  >
+                    <h5 class="card-title fs-2 fw-bold" id="foodName">
+                      Beef Tacos
+                    </h5>
+                    <div>
+                      <button class="btn btn-none card-icon">
+                        <i class="fa-solid fa-bookmark fa-lg"></i>
+                      </button>
+                      <button class="btn btn-none card-icon ms-2">
+                        <i class="fa-solid fa-clock-rotate-left fa-lg"></i>
+                      </button>
+                    </div>
+                  </div>
+                  <p class="card-text fs-5 second-color" id="foodDesc">
+                    Flavorful Mexican tacos with seasoned ground beef
+                  </p>
+                  <p class="card-text" id="foodUpdate">
+                    <small class="text-body-secondary"
+                      >Last updated 3 mins ago</small
+                    >
+                  </p>
+                  <div class="container">
+                    <ul
+                      class="nav nav-tabs pb-3 justify-content-between me-auto"
+                      role="tablist"
+                    >
+                      <li class="nav-item">
+                        <a
+                          class="nav-link active"
+                          data-bs-toggle="tab"
+                          href="#ingredients"
+                        >
+                          <div class="icons-tab">
+                            <i class="fa-solid fa-list-check"></i>
+                            <span class="fw-bold">Ingredients</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li class="nav-item">
+                        <a
+                          class="nav-link"
+                          data-bs-toggle="tab"
+                          href="#instructions"
+                        >
+                          <div class="icons-tab">
+                            <i class="fa-solid fa-dollar-sign"></i>
+                            <span class="fw-bold">Instructions</span>
+                          </div>
+                        </a>
+                      </li>
+
+                      <li class="nav-item">
+                        <a
+                          class="nav-link"
+                          data-bs-toggle="tab"
+                          href="#nutrition"
+                        >
+                          <div class="icons-tab">
+                            <i class="fa-solid fa-chart-line"></i>
+                            <span class="fw-bold">Nutrition </span>
+                          </div>
+                        </a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" data-bs-toggle="tab" href="#tips">
+                          <div class="icons-tab">
+                            <i class="fa-solid fa-building"></i>
+                            <span class="fw-bold">Chef's Tips</span>
+                          </div>
+                        </a>
+                      </li>
+                    </ul>
+
+                    <div class="tab-content mt-3 position-relative">
+                      <div class="tab-pane fade show active" id="ingredients">
+                        <div class="scroll-list">
+                          <div
+                            class="row align-items-center justify-content-between section-color p-4"
+                          >
+                            <div class="col-md-12 col-lg-6">
+                              <ol class="ingredients-list" id="foodIngredients">
+                                <li class="d-flex align-items-center my-3">
+                                  <span class="color-black w-100"
+                                    >500g ground beef</span
+                                  >
+                                </li>
+                                <li class="d-flex align-items-center">
+                                  <span class="color-black w-100"
+                                    >8 taco shells</span
+                                  >
+                                </li>
+                                <li class="d-flex align-items-center my-3">
+                                  <span class="color-black w-100"
+                                    >1 onion, diced</span
+                                  >
+                                </li>
+                                <li class="d-flex align-items-center">
+                                  <span class="color-black w-100"
+                                    >2 tablespoons taco seasoning</span
+                                  >
+                                </li>
+                                <li class="d-flex align-items-center my-3">
+                                  <span class="color-black w-100"
+                                    >Shredded lettuce</span
+                                  >
+                                </li>
+                                <li class="d-flex align-items-center">
+                                  <span class="color-black w-100"
+                                    >Diced tomatoes</span
+                                  >
+                                </li>
+                                <li class="d-flex align-items-center my-3">
+                                  <span class="color-black w-100"
+                                    >Shredded cheddar cheese</span
+                                  >
+                                </li>
+                                <li class="d-flex align-items-center">
+                                  <span class="color-black w-100"
+                                    >Sour cream</span
+                                  >
+                                </li>
+                                <li class="d-flex align-items-center my-3">
+                                  <span class="color-black w-100">Salsa</span>
+                                </li>
+                              </ol>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="tab-pane fade show" id="instructions">
+                        <div class="scroll-list">
+                          <div
+                            class="row align-items-center justify-content-between"
+                          >
+                            <div class="col-md-12 col-lg-12">
+                              <ol
+                                class="instructions-list"
+                                id="foodInstructions"
+                              >
+                                <li class="d-flex align-items-center my-3">
+                                  <span class="color-black w-100"
+                                    >Heat a large pot or wok over medium heat.
+                                    Add curry paste and cook for 1 minute until
+                                    fragrant.</span
+                                  >
+                                </li>
+                                <li class="d-flex align-items-center">
+                                  <span class="color-black w-100"
+                                    >Add half the coconut milk and stir to
+                                    combine with the curry paste.</span
+                                  >
+                                </li>
+                                <li class="d-flex align-items-center my-3">
+                                  <span class="color-black w-100"
+                                    >Add sliced chicken and cook until no longer
+                                    pink, about 5 minutes.</span
+                                  >
+                                </li>
+                                <li class="d-flex align-items-center">
+                                  <span class="color-black w-100"
+                                    >Add remaining coconut milk, vegetables,
+                                    fish sauce, and palm sugar.</span
+                                  >
+                                </li>
+                                <li class="d-flex align-items-center my-3">
+                                  <span class="color-black w-100"
+                                    >Simmer for 15-20 minutes until vegetables
+                                    are tender and sauce has thickened.</span
+                                  >
+                                </li>
+                              </ol>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="tab-pane fade show" id="nutrition">
+                        <div class="scroll-list">
+                          <div class="details">
+                            <div class="d-flex gap-3 mb-4">
+                              <div
+                                class="d-flex align-items-center justify-content-between p-3 bg-icons-color w-100"
+                              >
+                                <div class="d-flex align-items-center gap-2">
+                                  <div
+                                    class="d-flex align-items-center justify-content-center w-30 h-30 p-4 rounded-2"
+                                    style="background-color: #ffedd4"
+                                  >
+                                    <i
+                                      class="fa-solid fa-fire fa-lg"
+                                      style="color: #f54900"
+                                    ></i>
+                                  </div>
+                                  <p class="fs-16 color-black fw-bold p-0 my-0">
+                                    Calories
+                                  </p>
+                                </div>
+                                <p
+                                  id="caloriesValue"
+                                  class="fs-20 fw-bold p-0 m-0"
+                                >
+                                  420 kcal
+                                </p>
+                              </div>
+
+                              <div
+                                class="d-flex align-items-center justify-content-between p-3 bg-icons-color w-100"
+                              >
+                                <div class="d-flex align-items-center gap-2">
+                                  <div
+                                    class="d-flex align-items-center justify-content-center w-30 h-30 p-4 rounded-2 bg-color-blue"
+                                  >
+                                    <i
+                                      class="fa-solid fa-dumbbell fa-lg color-blue"
+                                    ></i>
+                                  </div>
+                                  <p class="fs-16 color-black fw-bold p-0 my-0">
+                                    Protein
+                                  </p>
+                                </div>
+                                <p
+                                  id="proteinValue"
+                                  class="fs-20 fw-bold p-0 m-0"
+                                >
+                                  36g
+                                </p>
+                              </div>
+                            </div>
+
+                            <div class="d-flex gap-3 mb-4">
+                              <div
+                                class="d-flex align-items-center justify-content-between p-3 bg-icons-color w-100"
+                              >
+                                <div class="d-flex align-items-center gap-2">
+                                  <div
+                                    class="d-flex align-items-center justify-content-center w-30 h-30 p-4 rounded-2"
+                                    style="background-color: #fef9c2"
+                                  >
+                                    <i
+                                      class="fa-solid fa-wheat-awn fa-lg"
+                                      style="color: #d08700"
+                                    ></i>
+                                  </div>
+                                  <p class="fs-16 color-black fw-bold p-0 my-0">
+                                    Carbohydrates
+                                  </p>
+                                </div>
+                                <p
+                                  id="carbohydratesValue"
+                                  class="fs-20 fw-bold p-0 m-0"
+                                >
+                                  32g
+                                </p>
+                              </div>
+
+                              <div
+                                class="d-flex align-items-center justify-content-between p-3 bg-icons-color w-100"
+                              >
+                                <div class="d-flex align-items-center gap-2">
+                                  <div
+                                    class="d-flex align-items-center justify-content-center w-30 h-30 p-4 rounded-2"
+                                    style="background-color: #fee1e1"
+                                  >
+                                    <i
+                                      class="fa-solid fa-droplet fa-lg"
+                                      style="color: #e7000b"
+                                    ></i>
+                                  </div>
+                                  <p class="fs-16 color-black fw-bold p-0 my-0">
+                                    Fat
+                                  </p>
+                                </div>
+                                <p id="fatValue" class="fs-20 fw-bold p-0 m-0">
+                                  36g
+                                </p>
+                              </div>
+                            </div>
+
+                            <div class="d-flex gap-3 mb-4">
+                              <div
+                                class="d-flex align-items-center justify-content-between p-3 bg-icons-color w-100"
+                              >
+                                <div class="d-flex align-items-center gap-2">
+                                  <div
+                                    class="d-flex align-items-center justify-content-center w-30 h-30 p-4 rounded-2"
+                                    style="background-color: #dbfce7"
+                                  >
+                                    <i
+                                      class="fa-solid fa-seedling fa-lg"
+                                      style="color: green"
+                                    ></i>
+                                  </div>
+                                  <p class="fs-16 color-black fw-bold p-0 my-0">
+                                    Fiber
+                                  </p>
+                                </div>
+                                <p
+                                  id="fiberValue"
+                                  class="fs-20 fw-bold p-0 m-0"
+                                >
+                                  4g
+                                </p>
+                              </div>
+
+                              <div
+                                class="d-flex align-items-center justify-content-between p-3 bg-icons-color w-100"
+                              >
+                                <div class="d-flex align-items-center gap-2">
+                                  <div
+                                    class="d-flex align-items-center justify-content-center w-30 h-30 p-4 rounded-2"
+                                    style="background-color: #fce7f3"
+                                  >
+                                    <i
+                                      class="fa-solid fa-cube fa-lg"
+                                      style="color: #e60076"
+                                    ></i>
+                                  </div>
+                                  <p class="fs-16 color-black fw-bold p-0 my-0">
+                                    Sodium
+                                  </p>
+                                </div>
+                                <p
+                                  id="sodiumValue"
+                                  class="fs-20 fw-bold p-0 m-0"
+                                >
+                                  820mg
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="tab-pane fade show" id="tips">
+                        <div class="scroll-list" id="foodTips"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="my-5 m-auto"
+                style="width: 80%; height: 0.0625rem; background-color: #e5e7eb"
+              ></div>
+              <div class="ms-5">
+                <button
+                  class="btn my-btn d-flex align-items-center gap-2 p-3"
+                  onclick="tryAnotherRecipe()"
+                >
+                  <i class="fa-solid fa-rotate"></i>
+                  Try Another Recipe
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

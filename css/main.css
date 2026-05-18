@@ -1,0 +1,302 @@
+/* colors */
+:root{
+    --logo-color : #FF5606;
+    --second-color:OKLCH(0.551 0.027 264.364);
+    --bg-color :#FFFBEC;
+    --icons-color :#4A5565;
+}
+body {
+    background-color: var(--bg-color);
+    font-family: sans-serif system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.w-90{
+    width: 90%;
+}
+.bg-icons-color{
+    background-color: #F9FAFB;
+}
+.h-30{
+    height: 1.875rem;
+}
+.w-30{
+    width: 1.25rem;
+}
+.fit-content{
+    width: fit-content;
+}
+.fs-12{
+    font-size: .75rem;
+}
+.fs-16 {
+    font-size: 1rem;
+}
+.fs-20 {
+    font-size: 1.25rem;
+}
+.color-black{
+    color: OKLCH(0.373 0.034 259.733);
+}
+.color-green{
+color: oklch(0.527 0.154 150.069);
+}
+.color-blue{
+color: oklch(0.488 0.243 264.376);
+}
+.bg-color-green {
+    background-color:#DBFCE7 ;
+}
+
+.bg-color-blue {
+    background-color: #DBEAFE;
+}
+.bg-color-orange{
+  background: linear-gradient(to bottom left, #f97316, #FF5606);
+}
+.navbar.bg-white{
+    background-color: white !important;
+}
+.icon i {
+    width: 3.125rem ;
+    height: 3.125rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.logo-color{
+    color: white;
+}
+.fs-12{
+    font-size: .75rem;
+}
+.second-color{
+    color: var(--second-color);
+}
+.section1{
+    background-color: var(--bg-color);
+}
+.bookmark-style {
+    color: var(--icons-color);
+}
+.bookmark-style:hover{
+    color: var(--logo-color);
+}
+button .btn-none{
+   border: none !important;
+   outline: none !important;
+   box-shadow: none !important;
+   text-decoration: none !important;  
+}
+.img-style{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    
+}
+.border-orange{
+    border: .0625rem solid var(--logo-color);
+
+}
+
+/* section 1 */
+.card-icon{
+    padding: .625rem;
+    color: var(--logo-color);
+    background-color: #ffedd4 ;
+    transition: background-color 0.2ms ease;
+}
+.card-icon:hover{
+  background-color: #FFD6A7;
+color: var(--logo-color);
+
+}
+.section1 .card {
+    border-color: #ffedd4;
+}
+.icons-tab {
+    color: var(--icons-color);
+    font-size: .875rem;
+}
+/* Active tab - color the link, icon and text */
+.nav-link.active {
+    color: var(--logo-color) !important;
+    border-bottom: 2px solid var(--logo-color) !important;
+}
+
+.nav-link.active i,
+.nav-link.active span {
+    color: var(--logo-color) !important;
+        border: none !important;
+}
+
+.nav .nav-tabs
+.nav-link,
+.nav-tabs .nav-link,
+.nav-link:focus,
+.nav-link:focus-visible,
+.nav-tabs .nav-link:focus,
+.nav-tabs .nav-link:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-bottom: none !important;
+}
+
+.nav-tabs .nav-link:focus-visible {
+    outline: none !important;
+    border: none !important;
+    box-shadow: 0 2px 0 0 var(--logo-color) !important;
+}
+
+.nav-tabs .nav-link.active {
+    border: none !important;
+    border-bottom: 2px solid var(--logo-color) !important;
+}
+
+.ingredients-list {
+    padding: 0;
+    list-style: none;
+    counter-reset: steps;
+}
+
+.ingredients-list li {
+    counter-increment: steps;
+    gap: 12px;
+}
+
+.ingredients-list li::before {
+    content: counter(steps);
+    width: 25px;
+    height: 25px;
+    background-color: var(--logo-color);
+    color: white;
+    border-radius: 50%;
+    font-size: .875rem;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+ul li {
+    list-style: none;
+}
+.section-color{
+    background-color: #ffedd4;
+    border-radius: .625rem;
+}
+.instructions-list {
+    padding: 0;
+    list-style: none;
+    counter-reset: steps;
+}
+
+.instructions-list li {
+    counter-increment: steps;
+    gap: 12px;
+}
+
+.instructions-list li::before {
+    content: counter(steps);
+    min-width: 50px;
+    height: 50px;
+    background-color: var(--logo-color);
+    color: white;
+    border-radius: 4px;
+    font-size: 20px;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.instructions-list li {
+    gap: 12px;
+}
+
+.scroll-list {
+    max-height: 300px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    margin-left: 1.875rem;
+   
+}
+
+.scroll-list-main {
+    max-height: 600px;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+}
+.scroll-list::-webkit-scrollbar ,.scroll-list-main::-webkit-scrollbar {
+    width: 6px;
+}
+
+.scroll-list::-webkit-scrollbar-track 
+,.scroll-list-main::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.scroll-list::-webkit-scrollbar-thumb 
+,.scroll-list-main::-webkit-scrollbar-thumb{
+    background: #FFDBD2;
+    border-radius: 999px;
+}
+
+.section-img{
+    height: inherit;
+}
+.section-img {
+    position: relative;
+}
+
+
+.review {
+    background-color: white;
+    border-radius: 1.25rem;
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding:  8px .625rem;
+    z-index: 1;
+}
+.time-section{
+    
+background-color: #FAF8F7;
+border-radius: .9375rem;
+margin-left: 1.875rem;
+position: absolute;
+    bottom:  120px;
+    left: 15px;
+    padding: 8px .625rem;
+    z-index: 1;
+
+    transform: translateX(12%);
+}
+.bg-icons-color {
+    flex: 1;
+}
+
+.section-style{
+ background-color: #FFFBEB;
+ border-left: solid .3125rem #FFB900;
+ border-radius: .9375rem;
+ font-weight: 400;
+ line-height: 1.5rem;
+}
+.my-btn {
+    background: linear-gradient(to right, #f97316, #ef4444);
+    color: white;
+    border: none;
+    font-weight: 600;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+}
+
+.my-btn:hover {
+    background: linear-gradient(to right, #ea6c0a, #dc2626);
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    color: white;
+}
